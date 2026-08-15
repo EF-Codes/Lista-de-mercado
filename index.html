@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <main class="app-container">
+        <header class="app-header">
+            <div class="info">
+                <h1>Lista de Compras</h1>
+                <p id="current-date"></p>
+                <div class="mode">
+                    <input type="checkbox" name="mode" id="mode" title="Modo Dark/Light"> <button id="clearStorageBtn"
+                        class="clear-btn" title="Limpar dados">
+                        <i class="ph ph-trash"></i> MC
+                    </button>
+                </div>
+            </div>
+            <div class="header-counters">
+                <span class="counter" id="task-counter"></span>
+                <span class="counter total" id="total-counter">R$ 0,00</span>
+            </div>
+        </header>
+        <form id="toDoForm" class="toDoForm">
+            <div class="input-group" style="position: relative;">
+                <input type="text" id="toDoInput" placeholder="Adicione um item..." required autocomplete="off">
+                <div id="suggestions-container" class="suggestions-container"></div>
+            </div>
+            <div class="input-group small">
+                <input type="number" id="quantityInput" placeholder="Qtd" min="1" value="1">
+            </div>
+            <div class="input-group small">
+                <input type="number" id="priceInput" placeholder="R$" step="0.01" min="0">
+            </div>
+            <button type="submit" aria-label="Adicionar item">
+                <i class="ph ph-plus"></i>
+            </button>
+        </form>
+        <ul id="toDoList" class="toDoList">
+        </ul>
+    </main>
+</body>
+
+</html>
